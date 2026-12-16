@@ -11,6 +11,7 @@ import api from "./lib/api";
 import UserContext from "./context/userContext";
 import { GoogleOAuthProvider } from "@react-oauth/google";
 import ResetPasswordPage from "./pages/resetPassword";
+
 function App() {
 	const [user, setUser] = useState(null);
 	const [userLoadingFinished, setUserLoadingFinished] = useState(false);
