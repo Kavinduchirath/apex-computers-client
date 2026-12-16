@@ -1,28 +1,28 @@
-const sampleCart = [
+// const sampleCart = [
 
-    {
-        product : {
-            productId : "123456",
-            name : "Sample Product 1",
-            image : "https://images.unsplash.com/photo-1682685794700-1f3e7c8d9b6e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1170&q=80",
-            price : 1000,
-            labelledPrice : 1500,
-        },
-        qty : 5
-    },
+//     {
+//         product : {
+//             productId : "123456",
+//             name : "Sample Product 1",
+//             image : "https://images.unsplash.com/photo-1682685794700-1f3e7c8d9b6e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1170&q=80",
+//             price : 1000,
+//             labelledPrice : 1500,
+//         },
+//         qty : 5
+//     },
 
-    {
-        product : {
-            productId : "123457",
-            name : "Sample Product 2",
-            image : "https://images.unsplash.com/photo-1682685794700-1f3e7c8d9b6e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1170&q=80",
-            price : 2000,
-            labelledPrice : 2500,
-        },
-        qty : 2
-    }
+//     {
+//         product : {
+//             productId : "123457",
+//             name : "Sample Product 2",
+//             image : "https://images.unsplash.com/photo-1682685794700-1f3e7c8d9b6e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1170&q=80",
+//             price : 2000,
+//             labelledPrice : 2500,
+//         },
+//         qty : 2
+//     }
 
-]
+// ]
 
 
 
